@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15%;
+
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 15% 90%;
+    --secondary-foreground: 0 0% 15%;
+
+    --muted: 200 15% 95%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 35 100% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 210 100% 50%;
+
+    --radius: 1rem;
+
+    /* Weather gradients */
+    --gradient-sunny: linear-gradient(135deg, hsl(35 100% 60%), hsl(25 100% 65%));
+    --gradient-clear: linear-gradient(135deg, hsl(210 100% 60%), hsl(220 100% 70%));
+    --gradient-clouds: linear-gradient(135deg, hsl(200 30% 70%), hsl(210 25% 80%));
+    --gradient-rain: linear-gradient(135deg, hsl(210 40% 40%), hsl(220 50% 50%));
+    --gradient-storm: linear-gradient(135deg, hsl(230 30% 30%), hsl(240 40% 40%));
+    --gradient-snow: linear-gradient(135deg, hsl(200 20% 85%), hsl(210 30% 90%));
+    --gradient-mist: linear-gradient(135deg, hsl(200 15% 75%), hsl(210 20% 85%));
+    
+    /* Glass effect */
+    --glass-bg: 255 255 255 / 0.15;
+    --glass-border: 255 255 255 / 0.25;
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
